@@ -1,6 +1,6 @@
 # 2015 #
 ### April ###
-Revise as instructed by Readers
+Revise/extend as instructed by Readers
 
 Write setup.py
 
@@ -10,6 +10,9 @@ Trim unused dependencies
 
 ## Summer of Code? ##
 ### May ###
+Implement Writeprint feature extractors & unit tests (see issue #1)
+
 ### June ###
+Writeprints should be ready by June 10th.
 ### July ###
 ### August ###
